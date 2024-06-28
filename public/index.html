@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EPIC Search</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>EPIC Search</h1>
+    <div class="form-group">
+      <div class="captcha-container">
+        <img id="captchaImage" alt="Captcha Image" />
+      </div>
+      <label for="captchaInput">Enter Captcha:</label>
+      <input type="text" id="captchaInput" required />
+    </div>
+    <div class="form-group">
+      <label for="epicIdInput">Enter EPIC ID:</label>
+      <input type="text" id="epicIdInput" required />
+    </div>
+    <button id="searchButton">Search</button>
+    <div id="result" class="result"></div>
+  </div>
+</body>
+</html>

@@ -4,9 +4,6 @@ const path = require('path');
 const winston = require('winston');
 const cors = require('cors');
 
-// ETIMEDOUT 117.239.179.149:443
-
-
 const app = express();
 const port = 3000;
 
@@ -38,7 +35,7 @@ app.get('/generate-captcha', async (req, res) => {
     res.json(response.data);
   } catch (error) {
     logger.error('Error generating captcha', { error: error.message });
-    res.status(500).json({ error: 'Error generating captcha' });
+    res.status(500).json({ error: error.message });
   }
 });
 
@@ -60,8 +57,8 @@ app.post('/search-by-epic', async (req, res) => {
     });
     res.json(response.data);
   } catch (error) {
-    logger.error('Error generating captcha', { error: error.message });
-    res.status(500).json({ error: 'Error searching by epic number' });
+    logger.error('error in search-by-epic', { error: error.message });
+    res.status(500).json({ error: error.message });
   }
 });
 

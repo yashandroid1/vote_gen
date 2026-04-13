@@ -3,26 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>EPIC Search</title>
+  <title>ECI Voter Search</title>
   <link rel="stylesheet" href="styles.css">
   <script defer src="script.js"></script>
 </head>
 <body>
-  <div class="container">
-    <h1>EPIC Search</h1>
-    <div class="form-group">
-      <div class="captcha-container">
-        <img id="captchaImage" alt="Captcha Image" />
+  <div class="main-container">
+    <div class="search-card">
+      <h1>Voter Search Portal</h1>
+      
+      <div class="form-group">
+        <div class="captcha-wrapper" id="refreshCaptcha">
+          <img id="captchaImage" alt="Loading Captcha..." />
+          <p class="hint">Click image to refresh</p>
+        </div>
+        <label>Enter Captcha</label>
+        <input type="text" id="captchaInput" placeholder="Enter code here" autocomplete="off" />
       </div>
-      <label for="captchaInput">Enter Captcha:</label>
-      <input type="text" id="captchaInput" required />
+
+      <div class="form-group">
+        <label>EPIC Number</label>
+        <input type="text" id="epicIdInput" placeholder="e.g. UBK0455444" />
+      </div>
+
+      <button id="searchButton">Search Details</button>
     </div>
-    <div class="form-group">
-      <label for="epicIdInput">Enter EPIC ID:</label>
-      <input type="text" id="epicIdInput" required />
-    </div>
-    <button id="searchButton">Search</button>
-    <div id="result" class="result"></div>
+
+    <div id="result" class="result-section"></div>
   </div>
 </body>
 </html>
